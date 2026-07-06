@@ -1,0 +1,11 @@
+# Spark temporary files and logs
+.spark-staging/
+spark-warehouse/
+metastore_db/
+derby.log
+*.lck
+
+# Python virtual environments & bytecode
+__pycache__/
+*.pyc
+.venv/
